@@ -18,7 +18,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       'Cut in a clean relaxed block from long-staple organic Supima cotton, this tee feels cool against the skin even during peak Indian summers. Reinforced ribbed neckline keeps its shape wash after wash.',
     price: 1599,
     discountPrice: 1199,
-    images: ['/images/prod-summer-tshirt.jpg', '/images/sum-tee-3.jpg'],
+    images: [`${import.meta.env.BASE_URL}images/prod-summer-tshirt.jpg`, `${import.meta.env.BASE_URL}images/sum-tee-3.jpg`],
     sizes: ['XS', 'S', 'M', 'L', 'XL', 'XXL'],
     colors: [
       { name: 'Black', hex: '#171717' },
@@ -77,7 +77,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       'Featuring a subtly dropped shoulder and breathable combed cotton jersey, the AirKnit Tee moves easily from weekend coffee runs to coastal travel.',
     price: 1799,
     discountPrice: 1399,
-    images: ['/images/sum-tee-2.jpg', '/images/sum-tee-4.jpg'],
+    images: [`${import.meta.env.BASE_URL}images/sum-tee-2.jpg`, `${import.meta.env.BASE_URL}images/sum-tee-4.jpg`],
     sizes: ['S', 'M', 'L', 'XL', 'XXL'],
     colors: [
       { name: 'Warm White', hex: '#FAF9F6' },
@@ -125,7 +125,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       'Designed for effortless off-duty styling, our bio-washed oversized tee offers featherlight softness with clean side slits and longer sleeves.',
     price: 1499,
     discountPrice: 1099,
-    images: ['/images/sum-tee-5.jpg', '/images/sum-tee-black-hanger.jpg'],
+    images: [`${import.meta.env.BASE_URL}images/sum-tee-5.jpg`, `${import.meta.env.BASE_URL}images/sum-tee-black-hanger.jpg`],
     sizes: ['XS', 'S', 'M', 'L', 'XL'],
     colors: [
       { name: 'Lilac Mist', hex: '#D8CFE0' },
@@ -162,7 +162,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       'Spun from breathable European flax and garment-washed for lived-in softness from day one. Features subtle curved hems and French seams for effortless warm-weather elegance.',
     price: 3299,
     discountPrice: 2599,
-    images: ['/images/prod-summer-shirt.jpg', '/images/sum-shirt-2.jpg'],
+    images: [`${import.meta.env.BASE_URL}images/prod-summer-shirt.jpg`, `${import.meta.env.BASE_URL}images/sum-shirt-2.jpg`],
     sizes: ['XS', 'S', 'M', 'L', 'XL', 'XXL'],
     colors: [
       { name: 'Warm White', hex: '#FAF9F6' },
@@ -211,7 +211,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       'Designed to be worn untucked over tailored shorts or wide-leg trousers, combining crisp linen texture with wrinkle-resistant cotton softness.',
     price: 2799,
     discountPrice: 2199,
-    images: ['/images/sum-shirt-1.jpg', '/images/sum-shirt-3.jpg'],
+    images: [`${import.meta.env.BASE_URL}images/sum-shirt-1.jpg`, `${import.meta.env.BASE_URL}images/sum-shirt-3.jpg`],
     sizes: ['S', 'M', 'L', 'XL', 'XXL'],
     colors: [
       { name: 'Sage Mist', hex: '#C5C8BE' },
@@ -248,7 +248,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       'Sharp enough for studio meetings yet airy for humid commutes, cut from high-twist cotton poplin with a clean minimal placket.',
     price: 2599,
     discountPrice: 1999,
-    images: ['/images/sum-shirt-black.jpg', '/images/prod-summer-shirt.jpg'],
+    images: [`${import.meta.env.BASE_URL}images/sum-shirt-black.jpg`, `${import.meta.env.BASE_URL}images/prod-summer-shirt.jpg`],
     sizes: ['S', 'M', 'L', 'XL'],
     colors: [
       { name: 'Black', hex: '#171717' },
@@ -284,7 +284,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       'Engineered for effortless comfort during warm afternoons. Tailored leg opening keeps the silhouette polished while deep welt pockets hold everyday essentials.',
     price: 1999,
     discountPrice: 1499,
-    images: ['/images/prod-summer-shorts.jpg', '/images/sum-shirt-3.jpg'],
+    images: [`${import.meta.env.BASE_URL}images/prod-summer-shorts.jpg`, `${import.meta.env.BASE_URL}images/sum-shirt-3.jpg`],
     sizes: ['S', 'M', 'L', 'XL', 'XXL'],
     colors: [
       { name: 'Grey', hex: '#9CA3AF' },
@@ -321,7 +321,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       'Cut in a flattering high-rise relaxed silhouette using breathable 10 oz summer denim washed for instant softness.',
     price: 1899,
     discountPrice: 1449,
-    images: ['/images/sum-shorts-denim.jpg'],
+    images: [`${import.meta.env.BASE_URL}images/sum-shorts-denim.jpg`],
     sizes: ['XS', 'S', 'M', 'L', 'XL'],
     colors: [
       { name: 'Blue', hex: '#9FB6CF' },
@@ -357,7 +357,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       'Our signature warm-weather trouser pairs clean front tailoring with a generous wide-leg cut that encourages natural airflow throughout the day.',
     price: 3499,
     discountPrice: 2799,
-    images: ['/images/prod-summer-trousers.jpg', '/images/sum-trousers-pool.jpg'],
+    images: [`${import.meta.env.BASE_URL}images/prod-summer-trousers.jpg`, `${import.meta.env.BASE_URL}images/sum-trousers-pool.jpg`],
     sizes: ['XS', 'S', 'M', 'L', 'XL'],
     colors: [
       { name: 'Beige', hex: '#D6C2A5' },
@@ -395,7 +395,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       'Engineered with 2% elastane and breathable cotton twill for effortless mobility in warm metropolitan commutes.',
     price: 2999,
     discountPrice: 2399,
-    images: ['/images/sum-trousers-chino.jpg', '/images/prod-summer-trousers.jpg'],
+    images: [`${import.meta.env.BASE_URL}images/sum-trousers-chino.jpg`, `${import.meta.env.BASE_URL}images/prod-summer-trousers.jpg`],
     sizes: ['S', 'M', 'L', 'XL', 'XXL'],
     colors: [
       { name: 'Beige', hex: '#E0D5C2' },
@@ -431,7 +431,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       'Hand-finished in airy Indian cotton with clean tonal stitching. Designed to be styled together or broken into timeless everyday separates.',
     price: 3899,
     discountPrice: 2999,
-    images: ['/images/prod-summer-cotton.jpg', '/images/sum-cotton-dress.jpg'],
+    images: [`${import.meta.env.BASE_URL}images/prod-summer-cotton.jpg`, `${import.meta.env.BASE_URL}images/sum-cotton-dress.jpg`],
     sizes: ['XS', 'S', 'M', 'L', 'XL'],
     colors: [
       { name: 'Beige', hex: '#C8B8A2' },
@@ -467,7 +467,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       'Breathable tailoring without heavy canvas lining. Soft shoulders and textured tonal buttons elevate crisp tees or dresses instantaneously.',
     price: 4599,
     discountPrice: 3699,
-    images: ['/images/sum-cotton-blazer.jpg', '/images/season-summer.jpg'],
+    images: [`${import.meta.env.BASE_URL}images/sum-cotton-blazer.jpg`, `${import.meta.env.BASE_URL}images/season-summer.jpg`],
     sizes: ['XS', 'S', 'M', 'L'],
     colors: [
       { name: 'Warm White', hex: '#EDE8DF' },
@@ -508,7 +508,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       'Cut from dense 420 GSM organic brushed cotton fleece, this hoodie holds a structured streetwear drape while locking in warmth without bulk. Features hidden kangaroo seam pockets and no-drawstring minimalist neckline.',
     price: 3699,
     discountPrice: 2899,
-    images: ['/images/prod-winter-hoodie.jpg', '/images/win-sweat-couple.jpg'],
+    images: [`${import.meta.env.BASE_URL}images/prod-winter-hoodie.jpg`, `${import.meta.env.BASE_URL}images/win-sweat-couple.jpg`],
     sizes: ['XS', 'S', 'M', 'L', 'XL', 'XXL'],
     colors: [
       { name: 'Black', hex: '#171717' },
@@ -557,7 +557,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       'Designed for effortless everyday layering under wool overcoats or puffers. Brushed interior delivers cozy cloud-soft warmth from crisp mornings to late nights.',
     price: 3199,
     discountPrice: 2499,
-    images: ['/images/win-hoodie-cream.jpg', '/images/win-hoodie-grey.jpg'],
+    images: [`${import.meta.env.BASE_URL}images/win-hoodie-cream.jpg`, `${import.meta.env.BASE_URL}images/win-hoodie-grey.jpg`],
     sizes: ['XS', 'S', 'M', 'L', 'XL'],
     colors: [
       { name: 'Warm White', hex: '#EDE8DC' },
@@ -595,7 +595,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       'An understated wardrobe anchor designed to pair with dark denim, winter trousers, or tailored coats.',
     price: 2999,
     discountPrice: 2299,
-    images: ['/images/win-hoodie-grey.jpg', '/images/win-hoodie-mint.jpg'],
+    images: [`${import.meta.env.BASE_URL}images/win-hoodie-grey.jpg`, `${import.meta.env.BASE_URL}images/win-hoodie-mint.jpg`],
     sizes: ['XS', 'S', 'M', 'L', 'XL', 'XXL'],
     colors: [
       { name: 'Grey', hex: '#A5A8AD' },
@@ -631,7 +631,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       'Tailored from a brushed Italian-style wool blend with satin lining for frictionless layering over chunky knits or hoodies. Clean belted waist creates a refined editorial profile.',
     price: 8499,
     discountPrice: 6499,
-    images: ['/images/prod-winter-jacket.jpg', '/images/rai-coat-beige.jpg'],
+    images: [`${import.meta.env.BASE_URL}images/prod-winter-jacket.jpg`, `${import.meta.env.BASE_URL}images/rai-coat-beige.jpg`],
     sizes: ['XS', 'S', 'M', 'L', 'XL'],
     colors: [
       { name: 'Beige', hex: '#DDD4C5' },
@@ -669,7 +669,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       'Wind-resistant matte shell packed with high-loft vegan thermal insulation. Designed for North Indian winters and high-altitude travel without excessive bulk.',
     price: 6499,
     discountPrice: 4999,
-    images: ['/images/win-jacket-snow.jpg', '/images/win-jacket-hanger.jpg'],
+    images: [`${import.meta.env.BASE_URL}images/win-jacket-snow.jpg`, `${import.meta.env.BASE_URL}images/win-jacket-hanger.jpg`],
     sizes: ['S', 'M', 'L', 'XL', 'XXL'],
     colors: [
       { name: 'Black', hex: '#171717' },
@@ -706,7 +706,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       'A sharp mid-weight layering piece crafted to bridge transitional autumns and mild winter evenings in Bengaluru, Mumbai, and Pune.',
     price: 5299,
     discountPrice: 4199,
-    images: ['/images/win-coat-olive.jpg', '/images/win-jacket-track.jpg'],
+    images: [`${import.meta.env.BASE_URL}images/win-coat-olive.jpg`, `${import.meta.env.BASE_URL}images/win-jacket-track.jpg`],
     sizes: ['XS', 'S', 'M', 'L'],
     colors: [
       { name: 'Olive', hex: '#555E40' },
@@ -741,7 +741,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       'Featuring classic V-stitch collar detail and structured drop shoulders, this crewneck pairs cleanly with pleated trousers or relaxed joggers.',
     price: 2499,
     discountPrice: 1899,
-    images: ['/images/prod-winter-sweatshirt.jpg', '/images/win-sweat-couple.jpg'],
+    images: [`${import.meta.env.BASE_URL}images/prod-winter-sweatshirt.jpg`, `${import.meta.env.BASE_URL}images/win-sweat-couple.jpg`],
     sizes: ['XS', 'S', 'M', 'L', 'XL', 'XXL'],
     colors: [
       { name: 'White', hex: '#FAF9F6' },
@@ -779,7 +779,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       'Elevated basics designed for effortless unisex layering, cut slightly boxy through the chest with tapered cuffs.',
     price: 2799,
     discountPrice: 2199,
-    images: ['/images/win-sweat-couple.jpg', '/images/prod-winter-sweatshirt.jpg'],
+    images: [`${import.meta.env.BASE_URL}images/win-sweat-couple.jpg`, `${import.meta.env.BASE_URL}images/prod-winter-sweatshirt.jpg`],
     sizes: ['XS', 'S', 'M', 'L', 'XL'],
     colors: [
       { name: 'Black', hex: '#171717' },
@@ -815,7 +815,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       'Slightly peached inside for cold-weather comfort while presenting a crisp matte twill face outside that works with sneakers or Chelsea boots.',
     price: 3699,
     discountPrice: 2899,
-    images: ['/images/prod-winter-trousers.jpg', '/images/win-trousers-wide.jpg'],
+    images: [`${import.meta.env.BASE_URL}images/prod-winter-trousers.jpg`, `${import.meta.env.BASE_URL}images/win-trousers-wide.jpg`],
     sizes: ['S', 'M', 'L', 'XL', 'XXL'],
     colors: [
       { name: 'Black', hex: '#23262B' },
@@ -851,7 +851,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       'Fluid wide-leg silhouette crafted in a crease-resistant wool blend that drapes cleanly over winter boots and pairs seamlessly with fitted knits.',
     price: 3999,
     discountPrice: 3199,
-    images: ['/images/win-trousers-wide.jpg', '/images/win-trousers-beige.jpg'],
+    images: [`${import.meta.env.BASE_URL}images/win-trousers-wide.jpg`, `${import.meta.env.BASE_URL}images/win-trousers-beige.jpg`],
     sizes: ['XS', 'S', 'M', 'L', 'XL'],
     colors: [
       { name: 'Black', hex: '#171717' },
@@ -887,7 +887,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       'Our everyday winter knit combines cozy loft with crisp architectural ribbing at the neckline, cuffs, and hem. Layers smoothly under coats without crowding sleeves.',
     price: 3999,
     discountPrice: 3199,
-    images: ['/images/prod-winter-sweater.jpg', '/images/promo-banner.jpg'],
+    images: [`${import.meta.env.BASE_URL}images/prod-winter-sweater.jpg`, `${import.meta.env.BASE_URL}images/promo-banner.jpg`],
     sizes: ['XS', 'S', 'M', 'L', 'XL', 'XXL'],
     colors: [
       { name: 'Grey', hex: '#9CA3AF' },
@@ -925,7 +925,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       'Plush mid-weight knit engineered to keep neck and shoulders insulated while maintaining a soft neutral tone palette.',
     price: 3499,
     discountPrice: 2699,
-    images: ['/images/win-sweater-winter.jpg', '/images/prod-winter-sweater.jpg'],
+    images: [`${import.meta.env.BASE_URL}images/win-sweater-winter.jpg`, `${import.meta.env.BASE_URL}images/prod-winter-sweater.jpg`],
     sizes: ['XS', 'S', 'M', 'L'],
     colors: [
       { name: 'Warm White', hex: '#FAF9F6' },
@@ -964,7 +964,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       'Engineered for heavy Indian monsoons without sacrificing urban aesthetics. Features ultrasonically welded seams, a sculpted storm-visor hood, and breathable underarm ventilation.',
     price: 4999,
     discountPrice: 3899,
-    images: ['/images/prod-rainy-jacket.jpg', '/images/rai-coat-rack.jpg'],
+    images: [`${import.meta.env.BASE_URL}images/prod-rainy-jacket.jpg`, `${import.meta.env.BASE_URL}images/rai-coat-rack.jpg`],
     sizes: ['XS', 'S', 'M', 'L', 'XL', 'XXL'],
     colors: [
       { name: 'Black', hex: '#171717' },
@@ -1013,7 +1013,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       'Built for sudden city showers and weekend treks. Water-shedding coated ripstop blocks wind and drizzle while keeping sweat vapor moving out.',
     price: 3499,
     discountPrice: 2699,
-    images: ['/images/rai-jacket-wind.jpg', '/images/rai-coat-anoraks.jpg'],
+    images: [`${import.meta.env.BASE_URL}images/rai-jacket-wind.jpg`, `${import.meta.env.BASE_URL}images/rai-coat-anoraks.jpg`],
     sizes: ['S', 'M', 'L', 'XL', 'XXL'],
     colors: [
       { name: 'Signal Red', hex: '#B9382C' },
@@ -1050,7 +1050,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       'Designed for trail days and coastal monsoons, combining expressive outdoor character with dependable rain deflection.',
     price: 4299,
     discountPrice: 3399,
-    images: ['/images/rai-jacket-hoods.jpg', '/images/rai-coat-shore.jpg'],
+    images: [`${import.meta.env.BASE_URL}images/rai-jacket-hoods.jpg`, `${import.meta.env.BASE_URL}images/rai-coat-shore.jpg`],
     sizes: ['XS', 'S', 'M', 'L', 'XL'],
     colors: [
       { name: 'Slate Teal', hex: '#4F6B6E' },
@@ -1085,7 +1085,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       'Classic trench tailoring re-engineered with invisible water-repellent coating and double-welded seams — transitioning cleanly from downpours to city cafés.',
     price: 5999,
     discountPrice: 4699,
-    images: ['/images/prod-rainy-raincoat.jpg', '/images/rai-coat-beige.jpg'],
+    images: [`${import.meta.env.BASE_URL}images/prod-rainy-raincoat.jpg`, `${import.meta.env.BASE_URL}images/rai-coat-beige.jpg`],
     sizes: ['XS', 'S', 'M', 'L', 'XL'],
     colors: [
       { name: 'Beige', hex: '#CBB89D' },
@@ -1123,7 +1123,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       'Deep storm-flap pockets, snap cuffs, and generous cut allow effortless layering over workwear or thick winter sweaters.',
     price: 6299,
     discountPrice: 4999,
-    images: ['/images/rai-coat-rack.jpg', '/images/rai-coat-shore.jpg'],
+    images: [`${import.meta.env.BASE_URL}images/rai-coat-rack.jpg`, `${import.meta.env.BASE_URL}images/rai-coat-shore.jpg`],
     sizes: ['S', 'M', 'L', 'XL', 'XXL'],
     colors: [
       { name: 'Olive', hex: '#4D5242' },
@@ -1160,7 +1160,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       'Cut cleanly like modern tailored trousers with the weather performance of technical rain pants. Ankle toggles prevent splashback during monsoon walks.',
     price: 2999,
     discountPrice: 2399,
-    images: ['/images/prod-rainy-pants.jpg', '/images/rai-pants-run.jpg'],
+    images: [`${import.meta.env.BASE_URL}images/prod-rainy-pants.jpg`, `${import.meta.env.BASE_URL}images/rai-pants-run.jpg`],
     sizes: ['XS', 'S', 'M', 'L', 'XL', 'XXL'],
     colors: [
       { name: 'Black', hex: '#171717' },
@@ -1197,7 +1197,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       'Articulated knees and reflective heel detailing make wet-weather rides and evening runs safe, dry, and unrestricted.',
     price: 2699,
     discountPrice: 2099,
-    images: ['/images/rai-pants-run.jpg', '/images/prod-rainy-pants.jpg'],
+    images: [`${import.meta.env.BASE_URL}images/rai-pants-run.jpg`, `${import.meta.env.BASE_URL}images/prod-rainy-pants.jpg`],
     sizes: ['S', 'M', 'L', 'XL', 'XXL'],
     colors: [
       { name: 'Black', hex: '#171717' },
@@ -1232,7 +1232,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       'Sleek enough for city streets yet impervious to deep puddles. Vulcanized natural rubber upper meets high-traction anti-slip lugs and cushioned removable insoles.',
     price: 3999,
     discountPrice: 2999,
-    images: ['/images/prod-rainy-shoes.jpg', '/images/rai-shoes-moto.jpg'],
+    images: [`${import.meta.env.BASE_URL}images/prod-rainy-shoes.jpg`, `${import.meta.env.BASE_URL}images/rai-shoes-moto.jpg`],
     sizes: ['S', 'M', 'L', 'XL', 'XXL'],
     colors: [
       { name: 'Black', hex: '#171717' },
@@ -1269,7 +1269,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       'Reinforced toe guard and hydro-channel tread keep footing confident across slick granite, tiles, and drenched avenues.',
     price: 4299,
     discountPrice: 3499,
-    images: ['/images/rai-shoes-puddle.jpg', '/images/prod-rainy-shoes.jpg'],
+    images: [`${import.meta.env.BASE_URL}images/rai-shoes-puddle.jpg`, `${import.meta.env.BASE_URL}images/prod-rainy-shoes.jpg`],
     sizes: ['S', 'M', 'L', 'XL'],
     colors: [
       { name: 'Black', hex: '#171717' },
@@ -1305,7 +1305,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       'Protected ankle gussets and oil-resistant rubber soles deliver dependable wet-weather grip without clunky rain-boot aesthetics.',
     price: 4499,
     discountPrice: 3599,
-    images: ['/images/rai-shoes-moto.jpg', '/images/rai-shoes-puddle.jpg'],
+    images: [`${import.meta.env.BASE_URL}images/rai-shoes-moto.jpg`, `${import.meta.env.BASE_URL}images/rai-shoes-puddle.jpg`],
     sizes: ['M', 'L', 'XL', 'XXL'],
     colors: [
       { name: 'Black', hex: '#171717' },
@@ -1339,7 +1339,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       'Crafted from hydrophobic interlock knit that refuses to cling in sticky monsoon humidity. Equally sharp for gym sessions, travel days, and humid runs.',
     price: 2999,
     discountPrice: 2299,
-    images: ['/images/prod-rainy-quickdry.jpg', '/images/rai-pants-run.jpg'],
+    images: [`${import.meta.env.BASE_URL}images/prod-rainy-quickdry.jpg`, `${import.meta.env.BASE_URL}images/rai-pants-run.jpg`],
     sizes: ['XS', 'S', 'M', 'L', 'XL'],
     colors: [
       { name: 'Blue', hex: '#4B6F99' },
@@ -1375,7 +1375,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       'Combines high-visibility amber styling with water-shedding outer yarn and quick-dry comfort for active monsoon movement.',
     price: 3899,
     discountPrice: 2999,
-    images: ['/images/rai-quickdry-yellow.jpg', '/images/prod-rainy-quickdry.jpg'],
+    images: [`${import.meta.env.BASE_URL}images/rai-quickdry-yellow.jpg`, `${import.meta.env.BASE_URL}images/prod-rainy-quickdry.jpg`],
     sizes: ['XS', 'S', 'M', 'L', 'XL'],
     colors: [
       { name: 'Amber Gold', hex: '#E3A42B' },
