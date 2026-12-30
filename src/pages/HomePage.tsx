@@ -31,7 +31,7 @@ export function HomePage() {
       <section className="relative overflow-hidden bg-[#171717]">
         <div className="relative min-h-[560px] w-full sm:min-h-[620px] lg:min-h-[700px]">
           <img
-            src="/images/hero-campaign.jpg"
+            src={`${import.meta.env.BASE_URL}images/hero-campaign.jpg`}
             alt="SEASONLY editorial campaign featuring Summer, Winter, and Rainy fashion"
             className="absolute inset-0 h-full w-full object-cover object-center opacity-85"
           />
@@ -188,7 +188,7 @@ export function HomePage() {
       <section className="mx-auto max-w-[1400px] px-4 py-12 sm:px-6 md:py-20 lg:px-10">
         <div className="relative overflow-hidden rounded-sm bg-[#171717]">
           <img
-            src="/images/promo-banner.jpg"
+            src={`${import.meta.env.BASE_URL}images/promo-banner.jpg`}
             alt="Minimalist SEASONLY garments curated on a matte black steel rail"
             className="h-[380px] w-full object-cover object-center sm:h-[420px] md:h-[460px]"
           />
