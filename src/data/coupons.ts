@@ -1,0 +1,45 @@
+import type { Coupon } from '../types';
+
+export const COUPONS: Coupon[] = [
+  {
+    code: 'FIRST10',
+    title: '10% Off First Order',
+    description: 'Welcome offer on any order of ₹1,499 or more.',
+    type: 'percent',
+    value: 10,
+    minOrder: 1499,
+    maxDiscount: 1000,
+    active: true,
+  },
+  {
+    code: 'SEASON15',
+    title: '15% Off Seasonal Bundle',
+    description: 'Save 15% when shopping orders above ₹3,999.',
+    type: 'percent',
+    value: 15,
+    minOrder: 3999,
+    maxDiscount: 1800,
+    active: true,
+  },
+  {
+    code: 'MONSOON500',
+    title: '₹500 Off Rainy Essentials',
+    description: 'Flat ₹500 off orders above ₹2,499 including Rainy pieces.',
+    type: 'flat',
+    value: 500,
+    minOrder: 2499,
+    seasonRestriction: 'rainy',
+    active: true,
+  },
+  {
+    code: 'WINTER20',
+    title: '20% Off Winter Layers',
+    description: 'Save 20% on orders above ₹4,499 when buying Winter styles.',
+    type: 'percent',
+    value: 20,
+    minOrder: 4499,
+    maxDiscount: 2200,
+    seasonRestriction: 'winter',
+    active: true,
+  },
+];
