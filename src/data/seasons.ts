@@ -12,8 +12,8 @@ export const SEASONS: Season[] = [
     themeLabel: 'BREATHABLE ESSENTIALS',
     accentHex: '#D6C2A5',
     bgTintHex: '#F7F3EC',
-    heroImage: '/images/season-summer.jpg',
-    cardImage: '/images/season-summer.jpg',
+    heroImage: `${import.meta.env.BASE_URL}images/season-summer.jpg`,
+    cardImage: `${import.meta.env.BASE_URL}images/season-summer.jpg`,
     highlights: ['100% Organic Cotton & Linen', 'Moisture-Wicking Weaves', 'Relaxed All-Day Fits'],
     fabricFocus: 'Linen · Supima Cotton · Poplin',
   },
@@ -28,8 +28,8 @@ export const SEASONS: Season[] = [
     themeLabel: 'LAYERED WARMTH',
     accentHex: '#8C7A65',
     bgTintHex: '#F0ECE6',
-    heroImage: '/images/season-winter.jpg',
-    cardImage: '/images/season-winter.jpg',
+    heroImage: `${import.meta.env.BASE_URL}images/season-winter.jpg`,
+    cardImage: `${import.meta.env.BASE_URL}images/season-winter.jpg`,
     highlights: ['380+ GSM Brushed Fleece', 'Merino & Wool Blends', 'Modular Layering Cuts'],
     fabricFocus: 'Heavy Fleece · Merino · Melton Wool',
   },
@@ -44,8 +44,8 @@ export const SEASONS: Season[] = [
     themeLabel: 'ALL-WEATHER PROTECTION',
     accentHex: '#4A5550',
     bgTintHex: '#EBEEEC',
-    heroImage: '/images/season-rainy.jpg',
-    cardImage: '/images/season-rainy.jpg',
+    heroImage: `${import.meta.env.BASE_URL}images/season-rainy.jpg`,
+    cardImage: `${import.meta.env.BASE_URL}images/season-rainy.jpg`,
     highlights: ['10,000mm Waterproof Rating', 'Taped Seams & Storm Flaps', 'Quick-Dry Breathable Lining'],
     fabricFocus: '3L PU Shell · Ripstop Nylon · Vulcanized Rubber',
   },
@@ -59,7 +59,7 @@ export const INITIAL_CATEGORIES: Category[] = [
     slug: 't-shirts',
     name: 'T-Shirts',
     description: 'Supima and organic cotton tees built for effortless breathability and everyday drape.',
-    image: '/images/prod-summer-tshirt.jpg',
+    image: `${import.meta.env.BASE_URL}images/prod-summer-tshirt.jpg`,
   },
   {
     id: 'cat-sum-shirts',
@@ -67,7 +67,7 @@ export const INITIAL_CATEGORIES: Category[] = [
     slug: 'shirts',
     name: 'Shirts',
     description: 'Relaxed linen, resort-collar, and crisp poplin shirts crafted for warm weather.',
-    image: '/images/prod-summer-shirt.jpg',
+    image: `${import.meta.env.BASE_URL}images/prod-summer-shirt.jpg`,
   },
   {
     id: 'cat-sum-shorts',
@@ -75,7 +75,7 @@ export const INITIAL_CATEGORIES: Category[] = [
     slug: 'shorts',
     name: 'Shorts',
     description: 'Tailored chino and airy drawstring linen shorts for weekend comfort.',
-    image: '/images/prod-summer-shorts.jpg',
+    image: `${import.meta.env.BASE_URL}images/prod-summer-shorts.jpg`,
   },
   {
     id: 'cat-sum-trousers',
@@ -83,7 +83,7 @@ export const INITIAL_CATEGORIES: Category[] = [
     slug: 'summer-trousers',
     name: 'Summer Trousers',
     description: 'Lightweight wide-leg and pleated trousers that move cleanly through humidity.',
-    image: '/images/prod-summer-trousers.jpg',
+    image: `${import.meta.env.BASE_URL}images/prod-summer-trousers.jpg`,
   },
   {
     id: 'cat-sum-cotton',
@@ -91,7 +91,7 @@ export const INITIAL_CATEGORIES: Category[] = [
     slug: 'cotton-wear',
     name: 'Cotton Wear',
     description: 'Minimalist co-ords, kurtas, and breezy lounge silhouettes in pure combed cotton.',
-    image: '/images/prod-summer-cotton.jpg',
+    image: `${import.meta.env.BASE_URL}images/prod-summer-cotton.jpg`,
   },
 
   // Winter (5)
@@ -101,7 +101,7 @@ export const INITIAL_CATEGORIES: Category[] = [
     slug: 'hoodies',
     name: 'Hoodies',
     description: 'Heavyweight 420 GSM boxy and zip hoodies in warm neutral palettes.',
-    image: '/images/prod-winter-hoodie.jpg',
+    image: `${import.meta.env.BASE_URL}images/prod-winter-hoodie.jpg`,
   },
   {
     id: 'cat-win-jackets',
@@ -109,7 +109,7 @@ export const INITIAL_CATEGORIES: Category[] = [
     slug: 'jackets',
     name: 'Jackets',
     description: 'Architectural wool overcoats, insulated puffers, and minimalist bombers.',
-    image: '/images/prod-winter-jacket.jpg',
+    image: `${import.meta.env.BASE_URL}images/prod-winter-jacket.jpg`,
   },
   {
     id: 'cat-win-sweatshirts',
@@ -117,7 +117,7 @@ export const INITIAL_CATEGORIES: Category[] = [
     slug: 'sweatshirts',
     name: 'Sweatshirts',
     description: 'Structured French terry and fleece crewnecks refined for everyday layering.',
-    image: '/images/prod-winter-sweatshirt.jpg',
+    image: `${import.meta.env.BASE_URL}images/prod-winter-sweatshirt.jpg`,
   },
   {
     id: 'cat-win-trousers',
@@ -125,7 +125,7 @@ export const INITIAL_CATEGORIES: Category[] = [
     slug: 'winter-trousers',
     name: 'Winter Trousers',
     description: 'Brushed wool-blend, heavyweight twill, and lined cargo trousers for cold days.',
-    image: '/images/prod-winter-trousers.jpg',
+    image: `${import.meta.env.BASE_URL}images/prod-winter-trousers.jpg`,
   },
   {
     id: 'cat-win-sweaters',
@@ -133,7 +133,7 @@ export const INITIAL_CATEGORIES: Category[] = [
     slug: 'sweaters',
     name: 'Sweaters',
     description: 'Soft merino turtlenecks, ribbed crewnecks, and textured knitwear essentials.',
-    image: '/images/prod-winter-sweater.jpg',
+    image: `${import.meta.env.BASE_URL}images/prod-winter-sweater.jpg`,
   },
 
   // Rainy (5)
@@ -143,7 +143,7 @@ export const INITIAL_CATEGORIES: Category[] = [
     slug: 'rain-jackets',
     name: 'Rain Jackets',
     description: 'Packable hooded shells and technical parkas with taped seams and matte finishes.',
-    image: '/images/prod-rainy-jacket.jpg',
+    image: `${import.meta.env.BASE_URL}images/prod-rainy-jacket.jpg`,
   },
   {
     id: 'cat-rai-raincoats',
@@ -151,7 +151,7 @@ export const INITIAL_CATEGORIES: Category[] = [
     slug: 'raincoats',
     name: 'Raincoats',
     description: 'Longline architectural rain trenches and storm coats built for heavy monsoons.',
-    image: '/images/prod-rainy-raincoat.jpg',
+    image: `${import.meta.env.BASE_URL}images/prod-rainy-raincoat.jpg`,
   },
   {
     id: 'cat-rai-pants',
@@ -159,7 +159,7 @@ export const INITIAL_CATEGORIES: Category[] = [
     slug: 'waterproof-pants',
     name: 'Waterproof Pants',
     description: 'DWR-coated commuter joggers and seam-sealed over-trousers for wet streets.',
-    image: '/images/prod-rainy-pants.jpg',
+    image: `${import.meta.env.BASE_URL}images/prod-rainy-pants.jpg`,
   },
   {
     id: 'cat-rai-shoes',
@@ -167,7 +167,7 @@ export const INITIAL_CATEGORIES: Category[] = [
     slug: 'waterproof-shoes',
     name: 'Waterproof Shoes',
     description: 'Minimalist matte Chelsea boots, weatherproof sneakers, and high-grip soles.',
-    image: '/images/prod-rainy-shoes.jpg',
+    image: `${import.meta.env.BASE_URL}images/prod-rainy-shoes.jpg`,
   },
   {
     id: 'cat-rai-quickdry',
@@ -175,7 +175,7 @@ export const INITIAL_CATEGORIES: Category[] = [
     slug: 'quick-dry-wear',
     name: 'Quick-Dry Wear',
     description: 'Ultra-light moisture-shedding tees, shirts, and utility sets that dry in minutes.',
-    image: '/images/prod-rainy-quickdry.jpg',
+    image: `${import.meta.env.BASE_URL}images/prod-rainy-quickdry.jpg`,
   },
 ];
 
